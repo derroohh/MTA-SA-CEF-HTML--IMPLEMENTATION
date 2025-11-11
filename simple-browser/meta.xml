@@ -1,0 +1,9 @@
+<meta>
+    <info author="YourName" name="simple-browser" type="script" version="1.0.0" />
+    <script src="client.lua" type="client" />
+
+    <!-- Files -->
+    <file src="html/index.html" />
+    <file src="html/style.css" />
+    <file src="html/script.js" />
+</meta>
